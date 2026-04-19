@@ -1,0 +1,83 @@
+/* Container */
+.container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* Form Row */
+.formRow {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+/* Inputs + Dropdown */
+input,
+select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  height: 20px;
+  font-size: 14px;
+}
+
+/* Make inputs wider */
+input {
+  width: 200px;
+}
+
+/* Dropdown width */
+select {
+  width: 200px;
+  height: 40px;
+}
+
+/* Button */
+button {
+  height: 40px;
+  padding: 0 15px;
+  border: none;
+  background: #4caf50;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #45a049;
+}
+
+/* Delete Button */
+.deleteBtn {
+  margin-left: 10px;
+  background: #f44336;
+}
+
+.deleteBtn:hover {
+  background: #d32f2f;
+}
+
+/* List */
+li {
+  margin: 5px 0;
+}
+
+/* Total Expenses */
+.totalExpenses {
+  font-size: 18px;
+  margin: 20px 0;
+  padding: 10px;
+  background: rgb(43, 42, 52);
+  border-radius: 5px;
+  text-align: center;
+}
+
+/* Chart Container */
+.chartContainer {
+  max-width: 400px;
+  margin: 20px auto;
+  padding: 10px;
+  background: rgb(43, 42, 52);
+  border-radius: 8px;
+}
